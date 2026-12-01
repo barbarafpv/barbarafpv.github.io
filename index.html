@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bárbara Junqueira</title>
+<meta name="description" content="Produção audiovisual, drones FPV e IA generativa. Currículo, equipamentos à venda e orçamentos pelo WhatsApp.">
+<meta property="og:title" content="Bárbara Junqueira">
+<meta property="og:description" content="Currículo, equipamentos à venda e orçamentos pelo WhatsApp.">
+<link rel="icon" type="image/png" href="logo-barbara.png">
+<style>
+  /* Layout: one centered column sized for a phone, logo then name then three stacked link buttons */
+  :root {
+    --bg: #ffffff;
+    --surface: #fbf7f2;
+    --ink: #1a1614;
+    --muted: #6e645c;
+    --rule: #eadfd4;
+    --accent: #D97000;
+    --accent-ink: #ffffff;
+    --font: "Segoe UI", "Helvetica Neue", Arial, system-ui, sans-serif;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #141110; --surface: #1f1a17; --ink: #f3eee9; --muted: #a99d93; --rule: #342c27; --accent: #F08A1C; --accent-ink: #1a1210; color-scheme: dark; }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    background: var(--bg); color: var(--ink); font-family: var(--font); line-height: 1.45;
+    min-height: 100vh; display: flex; justify-content: center;
+    padding-block: calc(env(safe-area-inset-top, 0px) + 56px) calc(env(safe-area-inset-bottom, 0px) + 40px);
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+  }
+  main { width: 100%; max-width: 440px; display: flex; flex-direction: column; align-items: center; gap: 28px; }
+  .id { display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; }
+  .logo { width: 76px; height: 76px; border-radius: 10px; }
+  h1 { margin: 6px 0 0; font-size: 1.75rem; font-weight: 300; letter-spacing: -0.3px; }
+  h1 b { font-weight: 700; }
+  .tag { margin: 0; color: var(--accent); font-weight: 600; font-size: .95rem; text-wrap: balance; }
+  .links { width: 100%; display: flex; flex-direction: column; gap: 12px; }
+  .btn {
+    display: flex; align-items: center; gap: 14px; width: 100%;
+    padding: 16px 18px; border-radius: 10px; text-decoration: none;
+    background: var(--surface); color: var(--ink); border: 1px solid var(--rule);
+    font-weight: 600; font-size: 1.02rem; transition: transform .15s ease, border-color .15s ease;
+  }
+  .btn:hover { border-color: var(--accent); transform: translateY(-1px); }
+  .btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  .btn svg { flex: none; width: 22px; height: 22px; color: var(--accent); }
+  .btn .txt { flex: 1; display: flex; flex-direction: column; min-width: 0; }
+  .btn small { font-weight: 400; color: var(--muted); font-size: .85rem; }
+  .btn.wa { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+  .btn.wa svg, .btn.wa small { color: var(--accent-ink); }
+  .btn.wa small { opacity: .85; }
+  .arrow { color: var(--muted); font-size: 1.1rem; }
+  .btn.wa .arrow { color: var(--accent-ink); }
+  footer { color: var(--muted); font-size: .82rem; text-align: center; display: flex; gap: 14px; flex-wrap: wrap; justify-content: center; }
+  footer a { color: var(--muted); text-decoration: none; }
+  footer a:hover { color: var(--accent); }
+  @media (prefers-reduced-motion: reduce) { .btn { transition: none; } .btn:hover { transform: none; } }
+</style>
+</head>
+<body>
+<main>
+  <div class="id">
+    <img class="logo" src="logo-barbara.png" alt="Logo Bárbara Junqueira" width="76" height="76">
+    <h1><b>Bárbara</b> Junqueira</h1>
+    <p class="tag">Produção audiovisual · Drones FPV · IA generativa</p>
+  </div>
+
+  <nav class="links" aria-label="Links">
+    <a class="btn" href="https://barbarafpv.github.io/curriculo/">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg>
+      <span class="txt">Meu currículo<small>Comunicação corporativa e criação</small></span>
+      <span class="arrow" aria-hidden="true">›</span>
+    </a>
+    <a class="btn" href="https://barbarafpv.github.io/equipamentos/">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13" r="3.5"/></svg>
+      <span class="txt">Equipamentos à venda<small>Câmera, VR e outros</small></span>
+      <span class="arrow" aria-hidden="true">›</span>
+    </a>
+    <a class="btn wa" href="https://wa.me/5531984484397?text=Ol%C3%A1%2C%20B%C3%A1rbara!%20Gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.5-.3z"/></svg>
+      <span class="txt">Orçamentos? Fale comigo<small>WhatsApp (31) 98448-4397</small></span>
+      <span class="arrow" aria-hidden="true">›</span>
+    </a>
+  </nav>
+
+  <footer>
+    <a href="https://instagram.com/drone.barbara" target="_blank" rel="noopener">@drone.barbara</a>
+    <a href="https://youtube.com/barbaraajunqueira" target="_blank" rel="noopener">YouTube</a>
+    <span>Belo Horizonte, MG</span>
+  </footer>
+</main>
+</body>
+</html>
